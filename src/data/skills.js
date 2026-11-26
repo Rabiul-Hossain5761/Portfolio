@@ -1,0 +1,122 @@
+import {
+  FaHtml5,
+  FaCss3Alt,
+  FaReact,
+  FaNodeJs,
+  FaGitAlt,
+  FaGithub,
+} from "react-icons/fa";
+
+import {
+  SiJavascript,
+  SiNextdotjs,
+  SiTailwindcss,
+  SiDaisyui,
+  SiMongodb,
+  SiExpress,
+  SiVercel,
+  SiNetlify,
+  SiPostman,
+  SiVisualstudiocode,
+} from "react-icons/si";
+
+export const skills = [
+  {
+    id: 1,
+    logo: <FaHtml5 />,
+    name: "HTML5",
+    color: "text-orange-500",
+    description: "Building structured and semantic web pages.",
+  },
+  {
+    id: 2,
+    logo: <FaCss3Alt />,
+    name: "CSS3",
+    color: "text-blue-500",
+    description: "Styling responsive and attractive web interfaces.",
+  },
+  {
+    id: 3,
+    logo: <SiTailwindcss />,
+    name: "Tailwind CSS",
+    color: "text-cyan-400",
+    description: "Building modern UI with utility-first CSS.",
+  },
+  {
+    id: 4,
+    logo: <SiDaisyui />,
+    name: "DaisyUI",
+    description: "Creating interfaces with ready-made UI components.",
+  },
+  {
+    id: 5,
+    logo: <SiJavascript />,
+    color: "text-yellow-400",
+    name: "JavaScript",
+    description: "Creating interactive and dynamic web applications.",
+  },
+  {
+    id: 6,
+    logo: <FaReact />,
+    color: "text-cyan-400",
+    name: "React.js",
+    description: "Building reusable and interactive user interfaces.",
+  },
+  {
+    id: 7,
+    logo: <SiNextdotjs />,
+    name: "Next.js",
+    color: "text-white",
+    description: "Developing modern full-stack web applications.",
+  },
+  {
+    id: 8,
+    logo: <FaNodeJs />,
+    name: "Node.js",
+    color: "text-green-500",
+    description: "Building server-side applications and APIs.",
+  },
+  {
+    id: 9,
+    logo: <SiExpress />,
+    name: "Express.js",
+    description: "Creating backend services and REST APIs.",
+  },
+  {
+    id: 10,
+    logo: <SiMongodb />,
+    name: "MongoDB",
+    color: "text-green-600",
+    description: "Storing and managing application data.",
+  },
+  {
+    id: 11,
+    logo: <FaGitAlt />,
+    name: "Git",
+    description: "Managing code versions and project history.",
+  },
+  {
+    id: 12,
+    logo: <FaGithub />,
+    name: "GitHub",
+    description: "Hosting code and collaborating on projects.",
+  },
+  {
+    id: 13,
+    logo: <SiPostman />,
+    name: "Postman",
+    description: "Testing and debugging REST APIs.",
+  },
+  {
+    id: 14,
+    logo: <SiVercel />,
+    name: "Vercel",
+    description: "Deploying and hosting web applications.",
+  },
+  {
+    id: 15,
+    logo: <SiNetlify />,
+    name: "Netlify",
+    description: "Deploying frontend web applications.",
+  },
+];
