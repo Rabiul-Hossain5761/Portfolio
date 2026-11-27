@@ -1,0 +1,11 @@
+
+export default function sitemap() {
+  return [
+    {
+      url: "https://portfolio-three-neon-phdz3voyrj.vercel.app",
+      lastModified: new Date(),
+      changeFrequency: "monthly",
+      priority: 1,
+    },
+  ];
+}
